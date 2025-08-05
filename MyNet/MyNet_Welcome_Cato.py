@@ -1,72 +1,61 @@
 """
-Empezamos a trabajar en mi red. Descarga y examina los contenidos del archivo 
-"MiRedS2-Bienvenida.py". Es tu primera aproximación al proyecto de red social.
+Let's start working on our network. Download and examine the contents of the file 
+"MiRedS2-Bienvenida.py". This is your first approach to the social network project.
 
-EJECUTA EL CÓDIGO
+RUN THE CODE
 
-Para empezar, vamos a utilizar las herramientas que conocemos para ejecutar 
-algunas acciones. Primero, tendrás que correr el código para mostrar un mensaje
-en pantalla dando la bienvenida al usuario y escribiendo el nombre de la red 
-"Mi red". A continuación, te pedimos que preguntes al usuario algunos datos 
-para empezar a construir su perfil. Toda la información del usuario se 
-almacenará en variables. Finalmente, se solicita escribir por pantalla los 
-datos de usuario recolectados.
+To begin, we will use the tools we know to perform some actions. First, you will need 
+to run the code to display a welcome message on the screen and print the name of the network 
+"My Network". Next, we ask you to request some information from the user to start building 
+their profile. All user information will be stored in variables. Finally, you are asked 
+to print the collected user data to the screen.
 
-En el código encontrarás comentarios que te guiarán para hacer lo que 
-mencionamos anteriormente. Ejecuta el código y observa qué ocurre. 
-Cuando hayas comprendido bien el programa, te invitamos a resolver el 
-ejercicio que se plantea a continuación. 
+In the code, you will find comments to guide you through the steps mentioned above. 
+Run the code and observe what happens. Once you fully understand the program, we invite 
+you to solve the following exercise.
 
-EJERCICIO 1
+EXERCISE 1
 
-Escribe 3 solicitudes de datos al usuario, por ejemplo, género, 
-número de teléfono, ciudad donde vive, país de nacimiento y dirección. 
-Guarda estos datos en variables del tipo correspondiente y finalmente 
-escríbelos por pantalla utilizando la función "print". Puedes agregar tantas 
-líneas de código como creas necesario.
+Write 3 user input requests, for example, gender, phone number, city of residence, 
+country of birth, and address. Store these data in appropriately typed variables and 
+finally print them using the "print" function. You may add as many lines of code as necessary.
 
-Cuando ejecutes el código y hayas completado el Ejercicio 1, 
-responde las preguntas del cuestionario que sigue para comprobar que lo has 
-hecho todo correctamente.
+Once you run the code and complete Exercise 1, answer the questions in the quiz that follows 
+to verify you have done everything correctly.
 """
 
-
-
-#Hola, para empezar con nuestro proyecto de red social, vamos a utilizar
-#las herramientas que conocemos para ejecutar algunas acciones.
+# Hello, to start our social network project, we will use the tools
+# we know to perform some actions.
 #
-#Primero, mostraremos un mensaje en pantalla dando la bienvenida al usuario
-#y escribiendo el nombre de la red.
+# First, we will display a message welcoming the user
+# and showing the name of the network.
 
-#A continuación preguntaremos algunos datos al usuario para poder construir su perfil,
-#y guardaremos esta información en variables.
+# Then, we will ask the user for some information to build their profile,
+# and store this information in variables.
 
-#Finalmente, escribiremos en pantalla todos los datos que hemos recolectado, y permitiremos
-#al usuario escribir un mensaje de estado.
+# Finally, we will print all the data we have collected and allow
+# the user to write a status message.
 
-#Te invito a examinar el código, leer los comentarios y comprender los tipos de datos
-#que estamos utilizando en cada caso.
+# I invite you to review the code, read the comments, and understand the data types
+# we are using in each case.
 
+# To learn more about the user, we’ll ask for some data.
+# For example, their birth year, and we’ll use this to estimate the user's age.
+# How? We'll use a variable to store the result of the age calculation.
+# This will be an integer variable.
 
-#Para conocer un poco más del usuario, vamos a preguntarle algunos datos.
-#Por ejemplo, su año de nacimiento, y aprovecharemos este dato descubrir la edad del usuario.
-#¿Cómo lo haremos?, usaremos una variable para guardar el resultado del cálculo de
-#la edad del usuario. Este es un dato de tipo entero.
+# Next, we'll ask the user's height in meters. This is a float value,
+# and we’ll use this to calculate centimeters.
 
-#A continuación le preguntaremos al usuario su estatura en metros. Este es un dato de tipo float,
-#y usaremos esta información para calcular los centimetros
-
-#Finalmente escribiremos en pantalla los datos que hemos recordado del usuario usando print y le solicitaremos
-#que escriba un mensaje para desplegar en pantalla.
+# Finally, we'll print the user data using print and ask for
+# a message to display.
 
 ############################################################
-# Lo primero que haremos será escribir un mensaje de bienvenida al usuario
-# con el nombre de la red. Puedes modificar este mensajes para que represente el nombre de tu propia red
-# Considera que al escribir """ también estamos delimitado un string, pero al hacerlo de esta manera,
-# cambios de línea que ocurran en el código se considerarán como parte del string.
-# Si no estás convencido, prueba el funcionamiento reemplazando los delimitadores por "
+# First, we will display a welcome message with the name of the network.
+# You can modify this message to represent your own network name.
+# Note: using triple quotes """ also defines a string that includes newlines.
 
-print("Bienvenido a ... ")
+print("Welcome to ... ")
 print("""
               _                  __
    ____ ___  (_)  ________  ____/ /
@@ -76,83 +65,112 @@ print("""
 
 """)
 
-#Primera interacción. Solicitamos al usuario que ingrese su nombre,
-#y lo guardamos en una variable de tipo str
-nombre = input("Para empezar, dime como te llamas. ")
+# First interaction: Ask for the user's name and store it in a string variable
+name = input("To start, tell me your name: ")
 print()
-print("Hola ", nombre, ", bienvenido a Mi Red")
-print()
-
-#Segunda interacción. Solicitamos el ingreso del año, y utilizamos este
-#dato para estimar la edad de la persona. ¿Por qué decimos que solo estamos "estimando" su edad?
-#¿Qué ocurre si eliminamos la conversión a tipo de dato 'int' de la siguiente línea?
-agno = int(input("Para preparar tu perfil, dime en qué año naciste. "))
-edad = 2025-agno-1
+print("Hi", name, ", welcome to My Network")
 print()
 
-#Tercera interacción. Solicitamos la estatura, medida en metros.
-#Utilizamos la conversión a 'int', y una expresión para convertir esto
-#a una medida en metros y centímetros
-estatura = float(input("Cuéntame más de ti, para agregarlo a tu perfil. ¿Cuánto mides? Dímelo en metros. "))
-estatura_m = int(estatura)
-estatura_cm = int( (estatura - estatura_m)*100 )
-
-#Cuarta interacción. Consultamos cuántos amigos tiene el usuario.
-num_amigos = int(input("Muy bien. Finalmente, cuéntame cuantos amigos tienes. "))
-
-#Con los datos recolectados escribimos en pantalla un texto que resuma los datos que hemos obtenido
+# Second interaction: Ask for the birth year and use it to estimate age
+year = int(input("To set up your profile, tell me the year you were born: "))
+age = 2025 - year - 1
 print()
-print("Muy bien,", nombre, ". Entonces podemos crear un perfil con estos datos.")
+
+# Third interaction: Ask for the user's height in meters and convert it to meters and centimeters
+height = float(input("Tell me more about you to complete your profile. How tall are you (in meters)? "))
+height_m = int(height)
+height_cm = int((height - height_m) * 100)
+
+# Fourth interaction: Ask for the number of friends
+num_friends = int(input("Great. Finally, how many friends do you have? "))
+
+# Print a summary of the collected data
+print()
+print("Very well,", name, ". Then we can create a profile with this data.")
 print("--------------------------------------------------")
-print("Nombre:  ", nombre)
-print("Edad:    ", edad, "años")
-print("Estatura:", estatura_m, "metro y", estatura_cm, "centímetros")
-print("Amigos:  ", num_amigos)
+print("Name:    ", name)
+print("Age:     ", age, "years old")
+print("Height:  ", height_m, "meter(s) and", height_cm, "centimeter(s)")
+print("Friends: ", num_friends)
 print("--------------------------------------------------")
-print("Gracias por la información. Esperamos que disfrutes con Mi Red.")
+print("Thanks for the information. We hope you enjoy My Network.")
 print()
 
-#Finalmente, solicitamos un mensaje de prueba que sirva para publicar un estado del usuario.
-mensaje = input("Ahora vamos a publicar tu primer mensaje. ¿Qué piensas hoy? ")
+# Ask for a status message
+message = input("Now let’s publish your first message. What are you thinking today? ")
 print()
 print("--------------------------------------------------")
-print(nombre, "dice:", mensaje)
+print(name, "says:", message)
 print("--------------------------------------------------")
 
-#Ahora puedes practicar solicitando más datos al usuario. Solo tienes que usar apropiadamente input() y print()
-#1. Escribe 3 solicitudes de datos al usuario, por ejemplo sexo, numero de telefono, ciudad donde vive,
-#   pais de nacimiento, direccion, etc. Guarda esos datos en variables del tipo, y finalmente escríbelos en pantalla
-#   utilizando print. Puedes agregar todas las líneas que necesites.
+# Exercise 1: Request additional user data
 print()
 
-#Genero
-genero = input("Necesito conocer un poco más de ti, como tu género. Indícalo a continuación: ")
+# Gender
+gender = input("We need to know a bit more about you, such as your gender: ")
 print()
 
-#Numero telefono
-telefono = input("Indica tu número de teléfono celular. Recuerda el código de tu país: +")
+# Phone number
+phone = input("Enter your mobile phone number (remember the country code: +): ")
 print()
 
-#Ciudad y Pais de nacimiento
-ciudad = input("También es necesario conocer tu ciudad y país de nacimiento. Primero la ciudad: ")
+# City and country of birth
+city = input("We also need to know your city and country of birth. First, the city: ")
 print()
-pais = input("Ahora el país:")
+country = input("Now the country: ")
 print()
 
-print("Revisemos los datos.")
+print("Let’s review your information.")
 print("--------------------------------------------------")
-print("Nombre:  ", nombre)
-print("Edad:    ", edad, "años")
-print("Estatura:", estatura_m, "metro y", estatura_cm, "centímetros")
-print("Amigos:  ", num_amigos)
-print("Género:", genero)
-print("Teléfono: +",telefono)
-print("Ciudad de nacimiento:", ciudad)
-print("País de nacimiento:", pais)
+print("Name:    ", name)
+print("Age:     ", age, "years old")
+print("Height:  ", height_m, "meter(s) and", height_cm, "centimeter(s)")
+print("Friends: ", num_friends)
+print("Gender:  ", gender)
+print("Phone:   +", phone)
+print("City of Birth: ", city)
+print("Country of Birth: ", country)
 print("--------------------------------------------------")
-print("Ahora sí, hemos complementado los datos de tu perfil en Mi Red.")
+print("Now your profile in My Network is complete.")
 print()
 
+# We’ll use a boolean variable to track whether the user wants to continue
+continue_using = True
+
+# This loop runs until the user decides to exit
+while continue_using:
+
+    # Ask the user for their choice
+    write_message = str(input("Do you want to write a message? (Y/N) "))
+
+    # Accept "Y", "y", or nothing as affirmative
+    if write_message == "Y" or write_message == "y" or write_message == "":
+        message = input("Let's publish a message. What are you thinking today? ")
+        print()
+        print("--------------------------------------------------")
+        print(name, "says:", message)
+        print("--------------------------------------------------")
+    elif write_message == "N" or write_message == "n":  # Exit the loop
+        continue_using = False
+    else:
+        continue_using = False
+
+# Exit message
+print("Thanks for using My Network. See you soon!")
+
+# You can now write as many messages as you want.
+# Note we used a while loop to keep asking for a message
+# until the user writes something other than "Y".
+
+# But social networks can do more than just sending messages.
+
+# We propose the following challenges:
+# 1. This program ends whenever 'write_message' is not "Y" or "y".
+#    Modify it so that it only ends when the user enters "N" or "n".
+#    If they type something else, ask again.
+#
+# 2. Modify this menu to allow the user to perform more actions.
+#    For example, you can add an action that allows the user to change their name.
 
 print("""
               
@@ -162,6 +180,5 @@ print("""
 |  . `  |   /  /_\  \    |  |     
 |  |\   |  /  _____  \   |  |     
 |__| \__| /__/     \__\  |__|     
-                                  
 
 """)
